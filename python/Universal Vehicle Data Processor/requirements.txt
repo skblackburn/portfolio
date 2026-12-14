@@ -1,0 +1,8 @@
+# Direct third-party dependencies observed in the public script imports.
+# Versions are not pinned; this is not a tested environment lockfile.
+pandas
+PyYAML
+ttkthemes
+chardet
+numpy
+openpyxl

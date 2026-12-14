@@ -1,23 +1,24 @@
-## My Approach to Building Python Tools
+# How I build Python tools
 
-I’ve always been someone who sees systems before they exist. For years, I could look at a messy process and immediately understand how it could be cleaner, clearer, and more intuitive — but I didn’t have the technical means to build the tools I imagined. With the rise of AI, that changed. I finally have a way to turn the workflows I’ve carried in my head for years into something real and usable.
+[Back to portfolio](../README.md)
 
-I’m not a traditional programmer, and I don’t pretend to be. My strength is understanding how a process should work, how data should flow, and how a tool should feel to the person using it. I design the logic, the structure, and the behavior of each system. AI helps me translate those designs into Python code.
+My starting point is an operational problem: a repetitive process, inconsistent inputs, or a rule-heavy workflow that is difficult to check by hand. I define how the data should move, what the rules mean, and what the person running the tool needs to see.
 
-Across the Python projects I’ve built:
+I use AI to help translate those designs into Python code. My contribution includes defining inputs and outputs, designing workflow logic and data structures, reviewing results, investigating exceptions, and refining the implementation against the business process.
 
-- I designed the workflows, logic, and data structures.  
-- I defined the rules, inputs, outputs, and processing steps.  
-- I created the architecture and system behavior.  
-- I used AI as a tool to help generate portions of the code that implement the logic I designed.  
-- I validated the outputs, refined the logic, and ensured the tools solve real business problems.  
+## My approach
 
-These projects reflect my ability to:
+- Understand the existing workflow before automating it.
+- Define the rules, required inputs, outputs, and processing stages.
+- Use configuration where rules need to be inspected or changed.
+- Validate results and investigate unexpected differences.
+- Make logs and exceptions useful to the person responsible for reviewing a run.
+- Refine the interface around the people who use the workflow.
 
-- break down complex business processes  
-- design clear and intuitive workflows  
-- create tools that solve real problems for real people  
-- collaborate with AI to bring ideas to life  
-- build systems that are practical, portable, and easy to use  
+## Selected examples
 
-At my core, I’m someone who sees what’s possible, imagines systems that didn’t exist before, and uses technology to make those systems real.
+- [Universal Vehicle Data Processor](Universal%20Vehicle%20Data%20Processor) — Python source and a GUI-based processing workflow, with setup limitations documented in its README.
+- [VIN Decoder](vin-decoder) — documentation of a VIN enrichment workflow; standalone code is not included in that folder.
+- [Vehicle Classifications](Vehicle%20Classifications%20) — classification and cell/segment-code work.
+
+These examples are a selection rather than a verified count of every program I've built. Public examples should not be treated as complete copies of an internal production environment.

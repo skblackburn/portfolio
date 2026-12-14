@@ -1,35 +1,52 @@
 # Portfolio — automation, data processing, and design
 
-A collection of the operational tools I've designed and built, mostly in automotive consumer research: vehicle data processing, VIN decoding, reporting automation, and reconciliation workflows. Client data and production credentials are excluded; sample configs, redacted screenshots, and write-ups stand in for them.
+A collection of operational tools I've designed and built, mostly in automotive consumer research: vehicle data processing, VIN enrichment, reporting automation, and reconciliation workflows. Public materials include code, configuration examples, screenshots, and write-ups; they are not a complete production environment.
 
-## Python — data processing tools
+[About me and my other projects](https://github.com/skblackburn) · [How I build Python tools](python/README.md)
 
-| Project | What it does |
-| --- | --- |
-| [Universal Vehicle Data Processor](python/Universal%20Vehicle%20Data%20Processor) | GUI tool that normalizes vehicle buyer files from multiple providers into one standardized output, driven by YAML/CSV brand-mapping config instead of hardcoded rules |
-| [VIN Decoder](python/vin-decoder) | NHTSA-based VIN decoding and enrichment, including reject-code handling so bad decodes fail loudly rather than passing through |
-| [Vehicle Classifications](python/Vehicle%20Classifications%20) | Classification and cell/segment-code assignment logic for vehicle records |
+## Start here
 
-Design notes on how I approach these tools are in [python/README.md](python/README.md).
+- [Universal Vehicle Data Processor](python/Universal%20Vehicle%20Data%20Processor) — the main Python code example, with a desktop interface and a multi-stage processing pipeline. Read its setup limitations before attempting a run.
+- [GUI screenshots](screenshots) — interface and output examples for the processing tools.
+- [Audit & Reconciliation](excel/Audit_Reconciliation) — a documentation-only example of record-level QA work; a workbook is not currently included in that directory.
+
+## Python — selected data processing tools
+
+These are selected examples, not an inventory of every tool I've created. Public materials vary by project.
+
+| Project | Purpose | Public materials |
+| --- | --- | --- |
+| [Universal Vehicle Data Processor](python/Universal%20Vehicle%20Data%20Processor) | Standardizes, validates, enriches, and prepares vehicle buyer files through a GUI-driven workflow | Python source, configuration examples, sample-data folder, and screenshots; not a self-contained end-to-end demo |
+| [VIN Decoder](python/vin-decoder) | VIN decoding and enrichment workflow | Documentation only; standalone code is not currently included |
+| [Vehicle Classifications](python/Vehicle%20Classifications%20) | Vehicle classification and cell/segment-code assignment | See the linked project folder for available materials |
 
 ## Excel — reporting and QA
 
-| Project | What it does |
+| Project | Purpose |
 | --- | --- |
-| [Audit & Reconciliation](excel/Audit_Reconciliation) | Reconciliation workbook for catching record-level discrepancies between source and delivered files |
+| [Audit & Reconciliation](excel/Audit_Reconciliation) | Record-level discrepancy review between source and delivered files; write-up only |
 | [Availability Report](excel/Availability%20Report%20) | Monthly vehicle-availability reporting automation |
-| [Dashboard](excel/Dashboard) | Operational dashboard for tracking processing status |
+| [Dashboard](excel/Dashboard) | Operational processing-status reporting |
 
-## Documentation
+## Web applications
 
-- [VIN data collection workflow](documentation/vin-scrapping-workflow) — end-to-end process documentation for the vehicle data pipeline
-- [Screenshots](screenshots) — redacted GUI captures of the processing tools in use
+These are additional projects described on my GitHub profile. Their inclusion here does not imply that a public, unrestricted live demo is available.
+
+| Project | Purpose | Where to learn more |
+| --- | --- | --- |
+| EchoMe | Family memories and legacy platform | [Repository](https://github.com/skblackburn/echome) |
+| AutoApp | Vehicle ownership and maintenance application | [Project description on my profile](https://github.com/skblackburn#autoapp--vehicle-ownership-assistant) |
+| Recipe Vault | Private family recipe application | [Project description on my profile](https://github.com/skblackburn#recipe-vault--private-family-recipe-app) |
+
+## Documentation and screenshots
+
+- [VIN data collection workflow](documentation/vin-scrapping-workflow) — vehicle data pipeline process documentation.
+- [Screenshots](screenshots) — GUI captures and output examples.
 
 ## Design
 
-Print and brand work in [Illustrator](design/Illustrator), [InDesign](design/InDesign), and [Canva](design/Canva), including a full cafe menu project.
+Print and brand work in [Illustrator](design/Illustrator), [InDesign](design/InDesign), and [Canva](design/Canva), including a cafe menu project.
 
-## Related work
+## Public scope
 
-- [echome](https://github.com/skblackburn/echome) — TypeScript family legacy platform (public)
-- Next.js/Supabase web apps and a CMS-backed company website live in private repositories; happy to demo on request.
+Client data and production credentials are not intended for publication here. Sample inputs and public write-ups illustrate workflows without providing the entire internal operating environment. A project description is not a guarantee that every dependency, reference file, or production feature is included.

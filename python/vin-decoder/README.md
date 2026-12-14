@@ -1,16 +1,29 @@
-# VIN Decoding Script
+# VIN Decoder — workflow overview
 
-**Purpose:**  
-This script automates decoding Vehicle Identification Numbers (VINs) to extract key vehicle details (make, model, year, etc.) for internal workflows.
+[Back to portfolio](../../README.md) · [Related processor project](../Universal%20Vehicle%20Data%20Processor)
 
-**What it does:**
-- Takes VINs as input (from a file or user input)
-- Sends them to a decoding source (API, database, or logic)
-- Returns structured information for each VIN
-- Reduces manual lookup time and errors
+## Public materials
 
-**Skills demonstrated:**
-- Python scripting
-- Data parsing and validation
-- Automation of repetitive tasks
-- Working with external data sources
+This folder currently contains documentation only. A standalone decoder script, runnable example, and test suite are not included here.
+
+## Purpose
+
+The workflow enriches Vehicle Identification Numbers (VINs) with structured vehicle information such as make, model, and model year, reducing repeated manual lookups in vehicle-data operations.
+
+## Workflow
+
+1. Accept VINs from an input file or user-supplied records.
+2. Obtain available vehicle attributes from a decoding source.
+3. Return structured information for downstream processing and review.
+
+This public write-up does not establish a specific API implementation or error-code contract. It should not be used as an integration guide.
+
+## Related work
+
+The [Universal Vehicle Data Processor](../Universal%20Vehicle%20Data%20Processor) includes public source for a broader vehicle-processing workflow. Its VIN mapping logic should not be assumed to be the same implementation as a standalone API decoder.
+
+## Skills represented
+
+- Defining a repeatable data-enrichment workflow.
+- Structuring vehicle attributes for downstream processing.
+- Identifying validation and review needs in operational data.
