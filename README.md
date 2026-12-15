@@ -8,7 +8,7 @@ A collection of operational tools I've designed and built, mostly in automotive 
 
 - [Universal Vehicle Data Processor](python/Universal%20Vehicle%20Data%20Processor) — the main Python code example, with a desktop interface and a multi-stage processing pipeline. Read its setup limitations before attempting a run.
 - [GUI screenshots](screenshots) — interface and output examples for the processing tools.
-- [Audit & Reconciliation](excel/Audit_Reconciliation) — a documentation-only example of record-level QA work; a workbook is not currently included in that directory.
+- [Audit & Reconciliation](excel/Audit_Reconciliation) — a how I reconciled a rebuilt Python pipeline against a legacy SAS process, record by record.
 
 ## Python — selected data processing tools
 
@@ -24,7 +24,7 @@ These are selected examples, not an inventory of every tool I've created. Public
 
 | Project | Purpose |
 | --- | --- |
-| [Audit & Reconciliation](excel/Audit_Reconciliation) | Record-level discrepancy review between source and delivered files; write-up only |
+| [Audit & Reconciliation](excel/Audit_Reconciliation) | Record-level reconciliation of a rebuilt Python pipeline against a legacy SAS process; write-up only |
 | [Availability Report](excel/availability-report) | Monthly vehicle-availability reporting automation |
 | [Dashboard](excel/Dashboard) | Operational processing-status reporting |
 
