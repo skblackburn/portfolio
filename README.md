@@ -18,14 +18,14 @@ These are selected examples, not an inventory of every tool I've created. Public
 | --- | --- | --- |
 | [Universal Vehicle Data Processor](python/Universal%20Vehicle%20Data%20Processor) | Standardizes, validates, enriches, and prepares vehicle buyer files through a GUI-driven workflow | Python source, configuration examples, sample-data folder, and screenshots; not a self-contained end-to-end demo |
 | [VIN Decoder](python/vin-decoder) | VIN decoding and enrichment workflow | Documentation only; standalone code is not currently included |
-| [Vehicle Classifications](python/Vehicle%20Classifications%20) | Vehicle classification and cell/segment-code assignment | See the linked project folder for available materials |
+| [Vehicle Classifications](python/vehicle-classifications) | Vehicle classification and cell/segment-code assignment | See the linked project folder for available materials |
 
 ## Excel — reporting and QA
 
 | Project | Purpose |
 | --- | --- |
 | [Audit & Reconciliation](excel/Audit_Reconciliation) | Record-level discrepancy review between source and delivered files; write-up only |
-| [Availability Report](excel/Availability%20Report%20) | Monthly vehicle-availability reporting automation |
+| [Availability Report](excel/availability-report) | Monthly vehicle-availability reporting automation |
 | [Dashboard](excel/Dashboard) | Operational processing-status reporting |
 
 ## Web applications

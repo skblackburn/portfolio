@@ -19,6 +19,6 @@ I use AI to help translate those designs into Python code. My contribution inclu
 
 - [Universal Vehicle Data Processor](Universal%20Vehicle%20Data%20Processor) — Python source and a GUI-based processing workflow, with setup limitations documented in its README.
 - [VIN Decoder](vin-decoder) — documentation of a VIN enrichment workflow; standalone code is not included in that folder.
-- [Vehicle Classifications](Vehicle%20Classifications%20) — classification and cell/segment-code work.
+- [Vehicle Classifications](vehicle-classifications) — classification and cell/segment-code work.
 
 These examples are a selection rather than a verified count of every program I've built. Public examples should not be treated as complete copies of an internal production environment.
